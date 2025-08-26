@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="cds_mail_systray_expand.addExpandButton"
+        t-inherit="mail.NotificationItem"
+        t-inherit-mode="extension"
+        owl="1">
+        <xpath expr="//button[hasclass('list-group-item')]" position="inside">
+            <button
+                class="o-mail-ChatWindow-command btn d-flex p-2 opacity-75 opacity-100-hover"
+                t-att-class="itemClass"
+                title="Open"
+                t-on-click.stop="aFunction">
+                Expand
+            </button>
+        </xpath>
+    </t>
+</templates>
